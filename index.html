@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Blog Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p style="font-size: 24px; color: green">
+        Esta frase está com estilo inline só para mostrar que ele prevalece sobre o CSS externo.
+    </p>
+
+    <h1 id="tituloPrincipal">Bem-vindo ao Meu Blog</h1>
+
+    <div>
+        <p>Sou estudante de tecnologia e decidi criar este blog para compartilhar meu aprendizado.</p>
+        <p>Aqui você vai encontrar anotações sobre HTML, CSS e outras ferramentas que estou estudando.</p>
+    </div>
+
+    <p class="fontes">
+        Quando comecei, fiquei impressionado com a quantidade de fontes disponíveis para personalizar o texto. 
+        O navegador escolhe a que estiver disponível na máquina do leitor.
+    </p>
+
+    <p class="recuo">
+        Hoje aprendi a usar a propriedade <code>text-indent</code> para criar recuos como em um livro. 
+        É curioso como pequenos detalhes tornam a leitura mais agradável. 
+        Quero aplicar isso em futuros projetos pessoais.
+    </p>
+
+    <p class="maiusculo-sublinhado">
+        este parágrafo foi transformado em letras maiúsculas e sublinhado apenas com css.
+    </p>
+
+    <p class="esquerda">Este parágrafo está alinhado à esquerda, como na maioria dos textos.</p>
+    <p class="direita">Este parágrafo está alinhado à direita, como uma assinatura no final de uma carta.</p>
+    <p class="centro">Este parágrafo está centralizado, ótimo para títulos ou destaques.</p>
+
+    <p class="px">Este texto usa fonte em pixels (16px). É uma unidade absoluta, sempre fixa.</p>
+    <p class="pt">Este texto usa fonte em pontos (12pt). Também é absoluto, mas menos usado em sites modernos.</p>
+
+    <div class="div-em">
+        <p>Aqui usei 1.5em relativo a 20px da div. Resultado: 30px. 
+        O "em" se ajusta de acordo com o tamanho da fonte do elemento pai.</p>
+    </div>
+
+    <div class="div-rem">
+        <p>Aqui usei 1.5rem relativo ao HTML (16px). Resultado: 24px. 
+        O "rem" é sempre baseado na raiz, garantindo mais consistência.</p>
+    </div>
+
+    <div class="cores-nome">
+        Este bloco tem fundo azul e texto branco. Estou usando nomes de cores simples.
+    </div>
+
+    <div class="cores-rgb">
+        Este bloco tem fundo em RGB (tomato) e texto branco. É um jeito mais preciso de definir cores.
+    </div>
+
+    <div class="cores-hex">
+        Este bloco usa hexadecimal para definir cores: #FF6347 para o fundo e #FFFFFF para o texto.
+    </div>
+
+    <p style="color:red;">
+        Este parágrafo está vermelho porque usei estilo inline. O CSS externo dizia azul, 
+        mas o inline tem mais prioridade.
+    </p>
+
+    <p class="paragrafo" id="paragrafoID">
+        Aqui testo especificidade: a classe define verde, o ID define laranja. 
+        O ID tem mais força e vence o conflito.
+    </p>
+</body>
+</html>

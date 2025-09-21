@@ -1,0 +1,115 @@
+p {
+  color: blue;
+}
+
+.paragrafo {
+  color: green;
+}
+
+#paragrafoID {
+  color: orange;
+}
+
+p {
+    font-size: 14pt;
+    color: blue;
+}
+
+#tituloPrincipal {
+    text-align: center;
+    color: red;
+}
+
+div p {
+    color: blue;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: Verdana;
+    color: darkblue;
+}
+
+.fontes {
+    font-family: "Times New Roman", Arial, serif, sans-serif;
+}
+
+.recuo {
+    text-indent: 40px;
+}
+
+.maiusculo-sublinhado {
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+.esquerda {
+    text-align: left;
+}
+.direita {
+    text-align: right;
+}
+.centro {
+    text-align: center;
+}
+
+.px {
+    font-size: 16px;
+}
+.pt {
+    font-size: 12pt;
+}
+
+.div-em {
+    font-size: 20px;
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.div-em p {
+    font-size: 1.5em;
+}
+
+html {
+    font-size: 16px;
+}
+.div-rem {
+    font-size: 1.5rem;
+    border: 1px dashed black;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.div-rem p {
+    font-size: 1.5rem;
+}
+
+.cores-nome {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.cores-rgb {
+    background-color: rgb(255, 99, 71);
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.cores-hex {
+    background-color: #FF6347;
+    color: #FFFFFF;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Exercício 19–20 */
+p {
+    color: blue;
+}
+.paragrafo {
+    color: green;
+}
+#paragrafoID {
+    color: orange;
+}
